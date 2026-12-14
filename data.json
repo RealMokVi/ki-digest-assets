@@ -1,69 +1,62 @@
 {
-  "outFile": "KI-Update-2026-12-10.pptx",
-  "dateLabel": "10. DEZEMBER 2026",
-  "subtitle": "Der tägliche KI-Digest für Praxis, Regulierung und Forschung",
-  "counts": { "praxis": 2, "tipps": null, "reg": 3, "forschung": 3 },
+  "outFile": "KI-Update-2026-12-14.pptx",
+  "dateLabel": "14. DEZEMBER 2026",
+  "subtitle": "Der tägliche KI-Digest — Montagslauf: Freitag bis Montag, plus Wochenrückblick",
+  "counts": { "praxis": 4, "tipps": null, "reg": null, "forschung": 2 },
+  "briefing": [
+    { "label": "Quellencheck", "text": "golem.de zeigt weiterhin nur die Cookie-/Paywall-Sperre, Table.Briefings liefert direkt weiterhin HTTP 445 – beides unverändert zur Vorwoche. the-decoder.de blieb mit Abstand die ergiebigste Quelle für Forschungsthemen im Berichtszeitraum. Keine neue relevante Quelle identifiziert." },
+    { "label": "Woche im Rückblick — Praxis-News", "text": "Meta startete den Agenten Muse in Deutschland, Google rollte Gemini for Business weltweit aus (inkl. Claude-Integration), Anthropics Claude Duet startete offiziell, Google veröffentlichte A2UI 1.0. Bei den Modellen kamen OpenEuroLLM Prelude 9B, Cohere Transcribe 2, Nano Banana 3 und Flung 8B hinzu. Heute ergänzen GPT-6.3 Astra, Molmo 3, Nvidia Nanolize und Codex Persistent Mode die Liste." },
+    { "label": "Woche im Rückblick — Tipps & Tricks", "text": "Checkliste gegen KI-UI-Schwächen, Interview-Prompt für Custom Instructions, Google-Sheets-Connector-Workflow, Praxisbeispiel Finn. Trotz 14-Tage-Fenster heute keine neuen Kandidaten." },
+    { "label": "Woche im Rückblick — Regulierung/Politik", "text": "NSA-Kryptografie-Überlegungen, Jensen Huangs Sicherheitsfreigabe-Affäre, EDPB/Digital Omnibus, deutsches Produkthaftungsgesetz, BND-/Verfassungsschutz-Reform, Microsofts Frontier-Audit-Forderung, CIA-Informationen für KI-Konzerne, automatisierte Verwaltungsbescheide, UK-Urteil Getty vs. Stability AI. Heute keine neuen, quellenkonformen Themen im Fenster; G20-Gipfel Miami als Beobachtungspunkt offen." },
+    { "label": "Woche im Rückblick — Bedeutende Forschung", "text": "Selbsthackendes Cyberangriffstool, SARS-ähnliche Coronaviren in Fledermausproben, Tencents Hy4, Studie zu KI-Rechenzentren im Orbit, Claudes Zwergplaneten-Fund, OpenAIs Wasserzeichen-Schwäche, Epoch-AI-Lernstudie, Metas Hirn-Foundation-Model, Weight Space Labs' Theta. Heute: Riemann-Beweisansatz und Studie zu gemeinsamen Datenzulieferern." }
+  ],
   "praxis": [
     {
-      "title": "Google rollt Firmenassistenten \"Gemini for Business\" weltweit aus und bindet Claude ein, OpenAI-Modelle sollen folgen",
-      "summary": "Google hat seinen im Oktober eingeführten KI-Agenten \"Gemini for Business\" laut CEO Sundar Pichai ab sofort weltweit für Unternehmen freigegeben; er wickelt mehrstufige Aufgaben wie Antwortentwürfe, Datenabruf in Google Sheets oder Terminabstimmung ab und lässt sich an Jira, Microsoft 365, Salesforce, ServiceNow und Slack anbinden. Neben Googles eigenen Gemini-4-Modellen können Unternehmen bereits Anthropics Claude Opus 5.5 und Claude Sonnet 5.5 aktivieren; OpenAI-Modelle sollen laut the-decoder.de ab dem 14. Dezember testweise folgen. Zusätzlich kündigt Google persönliche und Team-\"Minis\" als spezialisierte KI-Helfer an.",
+      "title": "GPT-6.3 Astra (OpenAI): wirbt mit niedrigeren Kosten statt reiner Leistung",
+      "summary": "OpenAI hat GPT-6.3 Astra als neues Spitzenmodell vorgestellt und wirbt primär mit Kosteneffizienz. Laut OpenAI erreicht Astra im Terminal-Bench 4.1 67,3% bei 4,40 USD/Aufgabe (ca. ein Zehntel der Kosten von Claude Fable 5.2). Vals AI misst unabhängig 71,72% bei 5,53 USD/Aufgabe – der Kostenvorteil relativiert sich damit auf etwa das 2,5-Fache. Listenpreise unverändert (8 USD Input / 40 USD Output pro Mio. Token).",
       "source": "heise.de",
-      "url": "https://www.heise.de/news/Google-Unternehmen-weltweit-erhalten-Zugang-zu-Gemini-for-business-11555400.html"
+      "url": "https://www.heise.de/news/GPT-6-3-Astra-OpenAI-wirbt-vor-allem-mit-niedrigeren-Kosten-pro-Aufgabe-11558434.html"
     },
     {
-      "title": "HP kündigt Business-Notebooks mit \"Adaptive Compute\" für verteilte agentische KI an",
-      "summary": "HP hat auf seiner Hausmesse Amplify 2026 eine Orchestrierungsschicht namens \"Adaptive Compute\" vorgestellt, die KI-Aufgaben automatisch zwischen Rechnern im Netzwerk verteilt, notfalls in die Cloud. Zum Start unterstützt: x86-Systeme mit AMD Ryzen AI Max (ZBook Ultra G2a, Z2 Mini G2a); das neue EliteBook X G3 kommt frühestens März 2027. Zentral verwaltbar über Token-Budgets, die Sicherheitssoftware \"Wolf Security\" soll unautorisierte KI-Nutzung erkennen.",
-      "source": "heise.de",
-      "url": "https://www.heise.de/news/KI-Nutzung-auf-Notebooks-HP-verteilt-und-sichert-ab-11553703.html"
+      "title": "Ai2 veröffentlicht offenes Vision-Modell Molmo 3 für räumliches Verständnis",
+      "summary": "Molmo 3 (4B/8B Parameter) ist auf räumliches Verständnis spezialisiert: Entfernungsschätzung, Oberflächenausrichtung, Objektmarkierung per Punkt/Umriss/3D-Box. Bei Entfernungsschätzung erreicht das 4B-Modell laut Ai2 83,6%, das 8B-Modell 83,0% – deutlich vor Gemini 4 Argon (62,0%) und GPT-6 Astra (57,8%). Gewichte, Trainingsdaten und Code sind offen verfügbar.",
+      "source": "the-decoder.de",
+      "url": "https://the-decoder.de/ai2-molmo-3-erklaert-geraete-direkt-im-foto-und-schaetzt-entfernungen-besser-als-grosse-frontier-modelle/"
+    },
+    {
+      "title": "Nvidia Nanolize: KI-Agenten schreiben aufgeblähten Code neu und sparen Token",
+      "summary": "Ein schreibender KI-Coding-Agent schreibt Repositories kompakter neu, ein strikt getrennter zweiter Agent prüft die Funktionalität per Tests. Der Code-Umfang sinkt laut Artikel um bis zu 59%, ohne Funktionsverlust; Code auf GitHub (NVlabs), Paper als arXiv 2612.10354. Details zur Token-Ersparnis liegen hinter einer Bezahlschranke.",
+      "source": "the-decoder.de",
+      "url": "https://the-decoder.de/nvidias-nanolize-laesst-ki-agenten-aufgeblaehten-code-neu-schreiben-und-spart-so-token/"
+    },
+    {
+      "title": "OpenAI erklärt \"Persistenten Modus\" in Codex",
+      "summary": "GPT-6.3 Astra arbeitet in Codex im neuen \"Persistent\"-Modus über längere Zeit eigenständig an einem Ziel weiter, ohne ständig neue Prompts. Aktivierung über Unendlich-Symbol oder Befehl \"/persistent\"/\"/goal\"; in Ruhephasen kein Token-Verbrauch, bei aktiver Arbeit aber höherer Verbrauch möglich. Normale Berechtigungsprüfungen gelten weiterhin.",
+      "source": "the-decoder.de",
+      "url": "https://the-decoder.de/openai-erklaert-persistenten-modus-in-codex-gpt-6-3-astra-soll-ohne-staendige-prompts-weiterarbeiten/"
     }
   ],
   "tipps": [],
-  "reg": [
-    {
-      "title": "BND- und Verfassungsschutz-Reform mit KI-gestützter Massendatenauswertung beschlossen",
-      "summary": "Der Bundestag hat am 13. November die von Innenminister Dobrindt vorgestellte Reform des Nachrichtendienstrechts beschlossen; Verfassungsschutz und BND erhalten erstmals operative Befugnisse wie KI-gestützte Massendatenauswertung, Hackbacks und längere Speicherfristen. Bundesrat befasst sich am 18.12., Inkrafttreten zum 31.12.2026 geplant. Kritiker halten die Reform trotz Nachbesserungen für verfassungswidrig.",
-      "source": "heise.de",
-      "url": "https://www.heise.de/hintergrund/Hackbacks-KI-Analysen-Co-Wie-BND-und-Verfassungsschutz-aufgeruestet-werden-11545979.html"
-    },
-    {
-      "title": "Microsoft fordert gesetzliche Pflichtprüfungen für Frontier-KI-Modelle und neue Cloud-Pflichten",
-      "summary": "Präsident Brad Smith fordert in einem Whitepaper, der US-Kongress solle bis Sommer 2027 Gesetze für behördliche Prüfungen/Freigaben bei Frontier-Modellen verabschieden (kleinere/offene Modelle ausgenommen). Cloud-Anbieter sollen risikobasiert prüfen, wer Zugriff auf Frontier-Rechenleistung erhält, kritische Vorfälle binnen 72 Stunden melden.",
-      "source": "heise.de",
-      "url": "https://www.heise.de/news/KI-Sicherheit-Microsoft-fordert-Kundenpruefung-bei-Cloud-Anbietern-11554621.html"
-    },
-    {
-      "title": "CIA versorgt laut Washington Post erstmals große KI-Konzerne mit streng geheimen China-Erkenntnissen",
-      "summary": "Laut Washington Post hat die CIA eine neue Einheit gegründet, die als streng geheim eingestufte wirtschaftsgeheimdienstliche Erkenntnisse zu Chinas KI-Forschung/-Spionage an KI-Konzerne (genannt: OpenAI, Anthropic, Google, Meta, xAI - unbestätigt) weitergibt. Bricht mit bisheriger Praxis, keine ausländischen Geschäftsgeheimnisse an US-Firmen weiterzugeben.",
-      "source": "the-decoder.de",
-      "url": "https://the-decoder.de/us-geheimdienst-versorgt-ki-konzerne-erstmals-mit-streng-geheimen-informationen/"
-    }
-  ],
+  "reg": [],
   "forschung": [
     {
-      "title": "Claude entdeckt bei der Suche nach \"Planet 9\" einen neuen Zwergplaneten-Kandidaten",
-      "summary": "Astrophysik-Doktorand Nolan Koblischke (Uni Toronto) ließ Claude Fable 5.2 öffentliche TESS-Teleskopdaten nach \"Planet 9\" durchsuchen. Statt Planet 9 fand die KI binnen unter 5 Stunden den Kandidaten \"TESS TNO-2\" (geschätzter Durchmesser 700-900 km), bestätigt durch Subaru-, Isaac-Newton-Teleskop und Pan-STARRS. Die IAU hat bislang nur 5 Zwergplaneten offiziell anerkannt, TESS TNO-2 noch nicht.",
-      "source": "heise.de",
-      "url": "https://www.heise.de/news/Anthropic-KI-sucht-Planet-9-und-findet-stattdessen-einen-neuen-Zwergplaneten-11554089.html"
+      "title": "OpenAI veröffentlicht Beweisansatz zur erweiterten Riemann-Hypothese",
+      "summary": "OpenAI hat zwölf KI-generierte Mathematik-Manuskripte veröffentlicht, darunter ein ca. 150-seitiges Papier mit einem Beweisansatz zur erweiterten Riemann-Hypothese. MIT-Mathematiker Andrew Sutherland bestand bei unabhängiger Prüfung mit Claude Code alle Tests zur erweiterten Riemann-Hypothese; bei der abc-Vermutung scheiterte ein Vergleichstest. Ein von Menschen vollständig verifizierter Beweis liegt weiterhin nicht vor – es ist ein Beweisansatz, kein bestätigter Beweis.",
+      "source": "the-decoder.de",
+      "url": "https://the-decoder.de/psychedelischer-traum-einer-uebermenschlichen-ki-openai-veroeffentlicht-zwoelf-mathe-manuskripte-mit-beweisansatz-zur-erweiterten-riemann-hypothese/"
     },
     {
-      "title": "OpenAIs Text-Wasserzeichen \"textGrain\" versagt bei einfachen Textänderungen",
-      "summary": "Laut erweiterter OpenAI-Studie erkennt textGrain unveränderte markierte Texte zu rund 90%. Nach Löschen von 20% der Wörter fällt die Erkennungsrate auf 47,26% (SynthID-Text 43,45%, TextSeal 38,78%), nach Ersetzen von ca. 6% der Wörter durch Synonyme auf 80,37%. Code unter Apache 2.0 auf GitHub verfügbar.",
+      "title": "Studie: OpenAI, Google, Anthropic und Meta teilen sich dieselben Datenzulieferer",
+      "summary": "Eine Studie (arXiv 2612.15301) wertete 1.950 Lieferbeziehungen zwischen 1.386 Akteuren aus: Führende KI-Entwickler nutzen einen kleinen, überlappenden Kreis direkter Zulieferer, höchstes Überschneidungsrisiko bei Scale AI und Mercor. Das Liefernetzwerk ist entlang nationaler Grenzen geteilt (USA liefert Modellzugänge nach China, China liefert Daten in die USA). Die Autoren warnen vor Verbreitung fehlerhafter Daten und zunehmender Modell-Ähnlichkeit.",
       "source": "the-decoder.de",
-      "url": "https://the-decoder.de/openais-chatgpt-text-wasserzeichen-ist-fuer-den-erkennungsalltag-unbrauchbar/"
-    },
-    {
-      "title": "Epoch AI: KI-Modelle lernen im Brettspiel-Benchmark EBR-bench erstmals substanziell durch Übung",
-      "summary": "Epoch AI testete mit EBR-bench den Lernfortschritt über mehrere unbewertete Runden. 13 Menschen gewannen im Mittel 9 Ziele durch Übung hinzu; Gemini 4 Carbon erreichte nach 8 Runden +7,2 Ziele (80% des menschlichen Lerngewinns), Gemini 4 Neon +5,0, Claude Fable 5.2 +4,4, GPT-5.6 Sol +2,4, Claude Fable 5 +1,3.",
-      "source": "the-decoder.de",
-      "url": "https://the-decoder.de/ki-modelle-lernen-erstmals-substanziell-durch-eigenes-ueben-und-kommen-fast-an-menschliche-lernkurve-heran/"
+      "url": "https://the-decoder.de/studie-zeigt-openai-google-und-anthropic-teilen-sich-dieselben-datenzulieferer/"
     }
   ],
   "omitted": [
-    { "title": "OpenAI: internes KI-Modell löst Ingenieuraufgaben mit mehr Rechenzeit deutlich besser", "source": "the-decoder.de", "url": "https://the-decoder.de/openai-internes-ki-modell-loest-ingenieuraufgaben-mit-mehr-rechenzeit-deutlich-besser/" },
-    { "title": "Festplatten der Zukunft: KI beschleunigt Materialsuche für Speicherschichten", "source": "heise.de", "url": "https://www.heise.de/news/Festplatten-der-Zukunft-KI-beschleunigt-Materialsuche-fuer-Speicherschichten-11554735.html" },
-    { "title": "KI macht die Fehlersuche zur Massenware, doch die Abwehr steckt im Flickenteppich fest", "source": "the-decoder.de", "url": "https://the-decoder.de/ki-macht-die-fehlersuche-zur-massenware-doch-die-abwehr-steckt-im-flickenteppich-fest/" },
-    { "title": "EPI tritt Fido Alliance bei und will agentisches Zahlen mitgestalten", "source": "heise.de", "url": "https://www.heise.de/news/EPI-tritt-Fido-Alliance-bei-und-will-agentisches-Zahlen-mitgestalten-11554996.html" },
-    { "title": "Running local LLMs like Qwen inside Datasette", "source": "simonwillison.net", "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/" },
-    { "title": "Earshot: speech to text that stays on your device", "source": "simonwillison.net", "url": "https://simonwillison.net/2026/Dec/8/earshot/" }
+    { "title": "Proton veröffentlicht quelloffenen KI-Programmieragenten Lumo Code", "source": "heise.de", "url": "https://www.heise.de/news/Proton-veroeffentlicht-quelloffenen-KI-Programmieragenten-Lumo-Code-11557724.html" },
+    { "title": "Googles KI-Brillen: erste Tests sehen Konkurrenz für Meta", "source": "heise.de", "url": "https://www.heise.de/news/Googles-KI-Brillen-Erste-Tests-sehen-ernsthafte-Konkurrenz-fuer-Meta-11558230.html" },
+    { "title": "G20-Gipfel Miami (14.-15.12.): KI-Regulierung als Streitpunkt", "source": "orf.at", "url": "https://orf.at/stories/3440938/" },
+    { "title": "Stanford/Northeastern-Initiative (ASRI): Management-Forschung für KI-Agenten", "source": "the-decoder.de", "url": "https://the-decoder.de/ki-agenten-wuerden-besser-arbeiten-wenn-sie-sich-wie-menschen-organisieren/" },
+    { "title": "Analyse: Kreativität und Urteilsvermögen sind kein dauerhaftes KI-Hindernis", "source": "the-decoder.de", "url": "https://the-decoder.de/neue-analyse-widerspricht-ki-kritikern-kreativitaet-und-urteilsvermoegen-sind-kein-dauerhaftes-hindernis/" }
   ]
 }
