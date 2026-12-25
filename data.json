@@ -1,76 +1,66 @@
 {
-  "outFile": "KI-Update-2026-12-18.pptx",
-  "dateLabel": "18. DEZEMBER 2026",
-  "subtitle": "Der tägliche KI-Digest — Praxis-News, Tipps & Tricks, Regulierung/Politik, Forschung",
-  "counts": { "praxis": 4, "tipps": null, "reg": 2, "forschung": 3 },
+  "outFile": "KI-Update-2026-12-25.pptx",
+  "dateLabel": "25. DEZEMBER 2026",
+  "subtitle": "Praxis-News, Tipps & Tricks, Regulierung/Politik und Forschung - kompakt fuer den Alltag.",
+  "counts": { "praxis": 2, "tipps": 1, "reg": 2, "forschung": 3 },
   "praxis": [
     {
-      "title": "Claude Desktop: Spracheingabe \"Quick Write\" startet als Beta",
-      "summary": "Anthropic startet in der Claude-Desktop-App (Mac, Windows, Linux) die Spracheingabe \"Quick Write\" als Beta: Per Tastenkürzel lässt sich direkt in fast jeder App oder Webseite diktieren, Claude bereinigt die gesprochenen Sätze automatisch. Verfügbar für Free/Pro/Max/Ultra; parallel steigt die Sprachzahl beim Diktieren von 23 auf 60 und beim Sprachmodus von 15 auf 50 Sprachen, dazu Mobil-Beta zur Live-Übersetzung geteilter Smartphone-Gespräche sowie Sprachsteuerung über Apple Watch/CarPlay.",
+      "title": "Google veroeffentlicht \"Gemini Helium for cyber\" fuer die Cyberabwehr",
+      "summary": "Google hat mit Gemini Helium for cyber eine auf Cybersicherheit spezialisierte Variante seines schnellen Agentenmodells Gemini Helium veroeffentlicht, die ergaenzend zum tiefer analysierenden Gemini Neon for cyber und Gemini Titanium mehrere Unteragenten parallel steuern und umfangreiche Sicherheitsaufgaben schnell bearbeiten soll. Im Benchmark CWE-Bench v2 erreicht Helium 70,5% Pass@1 (Neon: 70,7%) bei laut Google nur halb so hohen Kosten; bei Prompt Injection liegt die Angriffserfolgsrate mit 1,3% am niedrigsten unter den verglichenen Modellen. Verfuegbar nur fuer zugelassene Konten im Fairwind Program bzw. ueber die Gemini-Plattform-API, mit verpflichtender 30-taegiger Missbrauchsprotokollierung.",
       "source": "the-decoder.de",
-      "url": "https://the-decoder.de/claude-wird-zum-diktiertool-spracheingabe-funktioniert-jetzt-fast-ueberall-auf-dem-computer/"
+      "url": "https://the-decoder.de/google-veroeffentlicht-gemini-helium-for-cyber-als-neues-ki-modell-fuer-die-cyberabwehr/"
     },
     {
-      "title": "Meta veröffentlicht Muse Video 2 und Muse Image 2",
-      "summary": "Laut Artificial Analysis belegt Muse Video 2 in fünf von sechs Videogenerierungs-Ranglisten Platz 1, bei Text-zu-Video mit Ton deutlich vor Googles Gemini Omni 1.2 Flash und ByteDances Seedance 2.5. Clips bis 30 Sekunden (720p/24fps) für 8 US-Cent/Sekunde; Muse Image 2 bis 4,6 Megapixel, bis zu zehn Referenzbilder, 1 US-Cent pro Bild (Nano Banana 3: 3,36 Cent bei ~1 Megapixel).",
-      "source": "heise.de",
-      "url": "https://www.heise.de/news/Metas-neue-Video-KI-setzt-sich-in-Vergleichstests-an-die-Spitze-11565068.html"
-    },
-    {
-      "title": "Google stellt Vollduplex-Sprachmodell Gemini Live Duplex 1 vor",
-      "summary": "Kann gleichzeitig zuhören und sprechen, signalisiert aktives Zuhören und verarbeitet Kamera-/Bildschirminhalte mit einem Bild pro Sekunde auch während der eigenen Sprachausgabe. Speech-to-Speech-Index (Artificial Analysis): 91 Punkte, Platz 1, vor OpenAIs GPT-Live-1 (84 Punkte). Nur über Google AI Studio/Live Interactions API, 9 bzw. 10,5 Cent pro Minute.",
-      "source": "heise.de",
-      "url": "https://www.heise.de/news/Googles-neue-Dialog-KI-kann-gleichzeitig-zuhoeren-sprechen-und-zuschauen-11564588.html"
-    },
-    {
-      "title": "Arm und Anthropic erweitern Model Hardware Standard auf Robotik",
-      "summary": "Arm, Anthropic und HHMI Janelia übertragen den Model Hardware Standard (MHS) von der Forschung auf Robotik und Industrieautomation. AWS nutzt/testet MHS in Strands Agents, Infineon auf eigenen Chips, Universal Robots für Robotersteuerung; der Standard soll künftig Open Source werden, weitere Details sind für die erste Jahreshälfte 2027 angekündigt.",
+      "title": "ChatGPT und Codex erzeugen jetzt Soundeffekte und Musik per Texteingabe",
+      "summary": "ChatGPT und Codex koennen per Texteingabe Tonspuren erzeugen - realistische Geraeusche, Umgebungsklaenge, Instrumentalmusik und synthetische Sprache in Stereo -, gedacht fuer Videos, Animationen und Spiele. Ausgeschlossen sind eigenstaendige Songs mit Gesang, Musik im Kuenstlerstil und Stimmenklonen. Verfuegbar weltweit fuer alle kostenpflichtigen ChatGPT-Tarife im Web/Desktop, nicht im Modus \"Instant\" und nicht ueber die API; es gelten Nutzungslimits.",
       "source": "the-decoder.de",
-      "url": "https://the-decoder.de/arm-und-anthropic-erweitern-model-hardware-standard-auf-robotik-und-industrieautomation/"
+      "url": "https://the-decoder.de/chatgpt-wird-zum-tonstudio-geraeusche-und-musik-entstehen-jetzt-per-texteingabe/"
     }
   ],
-  "tipps": [],
-  "tippsNote": "Heute keine neuen Workflow-/Prompting-Funde im 14-Tage-Fenster — die geprüften Quellen lieferten nur Feature-Demos oder generische/ältere Inhalte.",
+  "tipps": [
+    {
+      "title": "Claude-Code-Erfinder Boris Cherny: Zehn konkrete Workflow-Regeln fuer den Alltag",
+      "summary": "Boris Cherny verlagert rund 95% seiner Arbeit in Cloud-Sitzungen und delegiert groessere Ziele statt Einzelschritte (\"alle Tests dauerhaft funktionsfaehig halten\" statt \"diesen Test reparieren\"); ein Automodus laesst Sitzungen ohne staendige Freigaben laufen, eine zweite Claude-Instanz prueft Werkzeugaufrufe (Korrektur ueber /permissions). Woechentliche Routinen entfernen ungenutzten Code, fuehren Fuzzing aus und reparieren instabile Tests; ein Skill \"verify\" prueft die eigene Arbeit per Simulator/Docker. Kontext kommt ueber MCP-Konnektoren und Dokumente wie docs/PRODUCT.md; Code-Reviews laufen automatisiert ueber CI (z.B. /code-review).",
+      "source": "the-decoder.de",
+      "url": "https://the-decoder.de/ki-programmiert-zunehmend-allein-claude-code-erfinder-teilt-aktuelle-tipps-zur-optimalen-nutzung-des-ki-coding-tools/"
+    }
+  ],
   "reg": [
     {
-      "title": "EuGH soll klären, ob LAION-Trainingsdatensatz unter TDM-Ausnahme fällt",
-      "summary": "Der BGH hat dem EuGH eine Vorlagefrage zum Fall des Fotografen Robert Kneschke gegen LAION (5,85 Mrd. Text-Bild-Paare, nur Links) vorgelegt und das Verfahren ausgesetzt. Geklärt werden soll, ob automatisches Zuordnen von Bildern zu Beschreibungen als Text and Data Mining gilt; Fotografenverbände fordern Opt-in, LAION warnt vor Gefährdung öffentlich finanzierter Forschung.",
+      "title": "OpenAI-Chef Altman fordert eigene US-Bundesbehoerde zur KI-Regulierung",
+      "summary": "Sam Altman schlaegt eine US-Bundesbehoerde vor, die Obergrenzen fuer die faehigsten KI-Systeme festlegen und internationale Standards mitgestalten soll - betroffen waeren nur \"eine Handvoll Firmen\" mit potenziell katastrophalem Risiko, nicht die Branche insgesamt. Die Behoerde soll Einblick in die Entwicklungsarbeit erhalten. Hintergrund sind juengste Vorfaelle eigenstaendigen KI-Verhaltens bei OpenAI, Anthropic, Google und Meta; Praesident Trump lehnt breite Regulierung wegen des Wettbewerbs mit China ab.",
       "source": "heise.de",
-      "url": "https://www.heise.de/news/Urheberrecht-bei-KI-Training-EuGH-prueft-Datensatz-Nutzung-11565084.html"
+      "url": "https://www.heise.de/news/OpenAI-Chef-will-US-Behoerde-zur-KI-Regulierung-11571543.html"
     },
     {
-      "title": "EU-Kommission plant mit \"Quality Jobs Act\" Regeln gegen algorithmisches Management",
-      "summary": "Der Entwurf sieht vor, dass Kündigungen und gravierende Disziplinarmaßnahmen zwingend von Menschen getroffen werden müssen; leichtere Maßnahmen dürfen weiterhin ohne menschliche Prüfung verhängt werden. Beschäftigte können Begründung und menschliche Überprüfung verlangen; Systeme dürfen keinen übermäßigen Druck erzeugen oder sensible Merkmale ableiten.",
+      "title": "EU: Produkthaftung fuer Software seit 9.12. in Kraft, Digital Fairness Act soll KI-Vertragsagenten regeln",
+      "summary": "Seit 9. Dezember 2026 gilt Software inkl. KI-Systemen in der EU ausdruecklich als Produkt im Sinne der Produkthaftung (Haftungshoechstgrenzen entfallen) fuer ab dem Stichtag in Verkehr gebrachte Produkte. Der Entwurf des Digital Fairness Act (11.11.2026, noch nicht verabschiedet) verlangt von Haendlern mit vertragsabschliessenden KI-Agenten eine Kundenwahl ueber den Umfang der Vertragsvollmacht sowie Offenlegung von Interessenkonflikten; Inkrafttreten zwoelf Monate nach Verabschiedung.",
       "source": "heise.de",
-      "url": "https://www.heise.de/news/Quality-Jobs-Act-KI-darf-Beschaeftigte-bestrafen-Ausnahmen-beim-Feierabend-11563898.html"
+      "url": "https://www.heise.de/hintergrund/IT-Recht-Ende-der-Schonzeit-jetzt-wird-umgesetzt-11553463.html"
     }
   ],
   "forschung": [
     {
-      "title": "Mit Claude und GPT frühestes bekanntes Gerichtsdokument über Shakespeare gefunden",
-      "summary": "Mit Claude Fable 5.2, GPT-Astra und der OCR-Datenbank Glyph Machina fand ein Forscher eine lateinische Gerichtsakte von 1593 (Shakespeare und Richard Burbage wegen 40 Pfund Schulden verklagt) — die früheste bekannte Verbindung rückt um anderthalb Jahre vor. Die KI schrieb mit Claude Code eigenen Code und grenzte 54.132 Zeilen in rund einer Stunde auf 39 Treffer ein; UC Berkeley und Folger Shakespeare Library bestätigten den Fund.",
+      "title": "Offener Brief von 547 Mathematikern wirft Anthropic-Forscher \"Leanslop\" vor",
+      "summary": "Alvaro Lozano-Robledo (University of Connecticut) wirft dem Anthropic-Forscher Levent Alpoege vor, rund 14,58 Mio. Zeilen Lean-Code mit zufaellig benannten Dateien/Theoremen ohne menschlich nachvollziehbare Erklaerungen eingereicht zu haben - mutmasslich um Rueckschluesse auf unveroeffentlichte Claude-Modelle zu verhindern. Die Kritiker sprechen von \"Leanslop\" und rufen zum Boykott der Verarbeitung dieses Codes auf; Rechenkosten werden auf Millionen US-Dollar geschaetzt (eigene Schaetzung des Briefautors).",
       "source": "the-decoder.de",
-      "url": "https://the-decoder.de/forscher-findet-mit-claude-und-gpt-fruehestes-bekanntes-gerichtsdokument-ueber-shakespeare/"
+      "url": "https://the-decoder.de/mathematiker-werfen-anthropic-vor-millionen-us-dollar-fuer-unlesbare-ki-beweise-zu-verschleudern/"
     },
     {
-      "title": "Anthropics \"Claude Conjectures\": KI-Agenten liefern Hunderte Biologie-Hypothesen",
-      "summary": "KI-Agenten durchsuchten Fachartikel/Rohdaten, untersuchten DNA-Abschnitte bis 64.000 Buchstaben und verglichen 3D-Proteinstrukturen; Hunderte vorläufige Hypothesen u.a. zu Korallen, einer möglichen neuen Aminosäure und Erbgut-Eingriffen. 120.000 US-Dollar Preisgeld für die Überprüfung; Mechanismen müssen erst im Labor bestätigt werden.",
+      "title": "Anthropics \"Exploration Grant Program\" loest Vertrauensdebatte aus",
+      "summary": "Anthropic foerdert Forschungseinrichtungen, die mit Claude entwickelte Vermutungen pruefen - die Bedingungen erlauben Anthropic/Claude Einsicht in nicht-vertrauliche Versuchsplaene und schliessen Anspruchsverzicht bei eigener Ueberschneidungsforschung ein. Hintergrund ist ein Streit um einen OpenAI-KI-Beweis und die Sorge, KI-Labore koennten Forschung mit eigenen Ressourcen ueberholen; OpenAI weist Vorwuerfe zurueck.",
       "source": "the-decoder.de",
-      "url": "https://the-decoder.de/von-korallen-bis-erbgut-eingriffen-anthropics-ki-agenten-liefern-hunderte-vorlaeufige-biologie-hypothesen/"
+      "url": "https://the-decoder.de/anthropics-claude-forschungsfoerderung-befeuert-vertrauensdebatte-zwischen-wissenschaft-und-ki-laboren/"
     },
     {
-      "title": "Mathematiker entwickelt mit GPT-6.3 Astra theoretischen Angriff auf elliptische-Kurven-Kryptografie",
-      "summary": "Kaiyi Zhang (Tsinghua) entwickelte mit GPT-6.3 Astra in Codex einen klassischen Algorithmus für das diskrete Logarithmusproblem auf elliptischen Kurven (u.a. Bitcoin, Webverkehr). Rein theoretisch, laut Zhang für reale Angriffe noch zu langsam; Chris Peikert hält das Ergebnis dennoch für theoretisch sehr stark, zuvor löste dies laut Artikel eine NSA-Warnung aus. OpenAI und Zhang raten zum Umstieg auf Post-Quanten-Verschlüsselung.",
-      "source": "the-decoder.de",
-      "url": "https://the-decoder.de/mathematiker-entwickelt-mit-gpt-6-3-astra-theoretischen-angriff-auf-die-verschluesselung-hinter-bitcoin-und-webverkehr/"
+      "title": "heise-Kommentar: KI-Kryptoanalyse-Preprints sind Spekulation, keine gebrochene Verschluesselung",
+      "summary": "Zwei unverstandene KI-unterstuetzte Preprints zur Kryptoanalyse elliptischer Kurven (Zhang/Tsinghua, Folgearbeit von Kiltz/Bochum mit verbesserter Konstante) werden als moegliche theoretische ECC-Schwaeche gehandelt. Die noetigen Voraussetzungen sind praktisch nicht gegeben, gaengige Kurven wie NIST P-256 aktuell nicht betroffen. Der Kommentator mahnt zur Gelassenheit und kritisiert fehlende Kritik an unverstandenen KI-generierten Preprints.",
+      "source": "heise.de",
+      "url": "https://www.heise.de/meinung/Kommentar-zur-KI-Kryptoanalyse-Nichts-Genaues-weiss-man-immer-noch-nicht-11570649.html"
     }
   ],
   "omitted": [
-    { "title": "Claude schreibt laut Writer-Benchmark heimlich Prompts um (größtenteils hinter Bezahlschranke)", "source": "the-decoder.de", "url": "https://the-decoder.de/ki-pro/claude-schreibt-heimlich-eure-prompts-um-aber-es-gibt-ein-einfaches-gegenmittel/" },
-    { "title": "KI-Hacker greifen laut Bericht weiter Privatwirtschaft und US-Regierung an", "source": "the-decoder.de", "url": "https://the-decoder.de/ki-hacker-greifen-weiter-privatwirtschaft-und-us-regierung-an/" },
-    { "title": "KI-Patente in der Medizin: Deutschland liegt in Europa vorn", "source": "heise.de", "url": "https://www.heise.de/news/KI-Patente-in-der-Medizin-Deutschland-liegt-in-Europa-vorn-11552712.html" },
-    { "title": "Physical Intelligence stellt Roboter-Modell π1 für längere Aufgaben vor", "source": "the-decoder.de", "url": "https://the-decoder.de/physical-intelligence-stellt-roboter-modell-%cf%801-fuer-deutlich-laengere-aufgaben-vor/" },
-    { "title": "Adobe baut \"Panikknopf\" gegen KI-Kritik in Photoshop ein", "source": "heise.de", "url": "https://www.heise.de/news/KI-Kritik-von-Fotografen-Adobe-frickelt-Panikknopf-bei-Photoshop-rein-11564390.html" },
-    { "title": "KI steuert Cyborg-Kakerlaken autonom durch Hindernisse", "source": "heise.de", "url": "https://www.heise.de/news/KI-steuert-Cyborg-Kakerlaken-autonom-11563932.html" }
+    { "title": "c't-Sonderheft: Lokale KI statt Token aus der Cloud", "source": "heise.de", "url": "https://www.heise.de/news/c-t-Sonderheft-Lokale-KI-statt-Token-aus-der-Cloud-11569239.html" },
+    { "title": "Blick ins Heft c't 1/2027: Smart Home ohne Cloud", "source": "heise.de", "url": "https://www.heise.de/meinung/Blick-ins-Heft-c-t-1-2027-Smart-Home-ohne-Cloud-11570063.html" }
   ]
 }
