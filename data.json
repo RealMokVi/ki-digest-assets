@@ -1,106 +1,86 @@
 {
-  "outFile": "pptx/KI-Update-2026-12-30.pptx",
-  "dateLabel": "30. DEZEMBER 2026",
+  "outFile": "pptx/KI-Update-2026-12-31.pptx",
+  "dateLabel": "31. DEZEMBER 2026",
   "subtitle": "Praxis-News, Tipps & Tricks, Regulierung und Forschung rund um KI – täglich kuratiert.",
   "counts": {
     "praxis": 4,
-    "tipps": 3,
-    "reg": 1,
-    "forschung": 2
+    "tipps": 2,
+    "reg": 3,
+    "forschung": 1
   },
   "praxis": [
     {
-      "title": "Anthropic zieht Überwachungsfunktion „Umber Finch“ aus Claude Desktop zurück",
-      "summary": "Nachdem Nutzer im Code von Claude Desktop ein verstecktes Modul namens „Umber Finch“ entdeckt hatten, hat Anthropic den Test am 29.12. vollständig gestoppt und eingeräumt, dass der Code deutlich mehr Datenzugriff ermöglicht hätte als nötig. Das Modul lief laut Anthropic vom 15. bis 27. Dezember bei weniger als zehn Prozent der Free-, Pro-, Max- und Ultra-Konten und sollte Account-Missbrauch wie den Weiterverkauf gesperrter Zugänge aufdecken; erhoben wurden u. a. Gerätekennungen, Hardware-Daten und Informationen zu VPN-/Proxy-Nutzung, jedoch laut Anthropic keine Chats oder Dokumente. Der Code wird per automatischem Update aus Claude Desktop sowie den iOS-/Android-Apps entfernt; Team-, Enterprise- und API-Konten waren ohnehin nicht betroffen.",
-      "source": "heise.de",
-      "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html"
-    },
-    {
-      "title": "Google-Hack: Angreifer stiehlt Code von zwei Gemini-KI-Modellen",
-      "summary": "Ein Angreifer drang laut einem Google-Blogbeitrag am 24./25.12. über eine Schwachstelle bei Mitarbeiter-Zugangsdaten in eine isolierte Testumgebung für Gemini-Modelle in Googles Cloud ein und kopierte Code der breit verfügbaren Modelle Gemini 4 Hydrogen und Gemini 4 Carbon. Google sperrte den Zugang und erklärt, es gebe keine Hinweise auf manipulierte Modelle oder Zugriff auf Kunden-, Nutzer- oder Trainingsdaten; auch für Zugriff auf weitere, unveröffentlichte Modelle sieht Google keine Anzeichen. Der Konzern untersucht den Vorfall mit Strafverfolgungsbehörden und beobachtet nach eigenen Angaben mehrere ähnliche Versuche, KI-Modelle bei verschiedenen Anbietern abzugreifen.",
+      "title": "Anthropic schränkt Zero Data Retention für Claude Opus 5.6 bei Firmenkunden ein",
+      "summary": "Anthropic speichert Nutzungsdaten von Claude Opus 5.6 künftig standardmäßig 30 Tage lang – bislang galt das nur für die Spitzenmodelle Fable und Mythos. Firmenkunden mit Zero-Data-Retention-Vertrag über API, Claude Code, AWS Bedrock, Google Cloud oder Microsoft Foundry brauchen für Opus 5.6 künftig eine gesonderte Freigabe, sonst müssen sie auf Opus 5.5 ausweichen. Als Grund nennt Anthropic Sicherheit: Jailbreaks, Spionage oder Daten-Erpressung ließen sich oft erst über mehrere Anfragen hinweg erkennen; nach 30 Tagen werden die Daten automatisch gelöscht und nicht fürs Training genutzt.",
       "source": "the-decoder.de",
-      "url": "https://the-decoder.de/google-hack-angreifer-stiehlt-code-von-zwei-gemini-ki-modellen/"
+      "url": "https://the-decoder.de/claude-opus-5-6-anthropic-schraenkt-zero-data-retention-fuer-firmenkunden-ein/"
     },
     {
-      "title": "Mistral: Hacker verschafften sich Zugriff auf Vibe-Sandboxes, API-Schlüssel in Gefahr",
-      "summary": "Unbekannte verschafften sich laut Mistral Anfang November Zugriff auf temporäre Cloud-Sandboxes des KI-Assistenten Vibe, in denen das Tool u. a. per GitHub-Anbindung programmieren oder administrative Aufgaben erledigen kann. Betroffen sind Kunden, die am 3./4. November eine Sandbox angelegt hatten; Mistral will die Gefahr innerhalb weniger Stunden eingedämmt haben, kann aber bisher nicht sagen, ob und welche Daten abgeflossen sind – möglich wäre etwa Quellcode aus verbundenen GitHub-Repositories. Betroffenen wird empfohlen, API-Schlüssel/Tokens zu sperren und neu zu erzeugen, Passwörter zu ändern und GitHub-Berechtigungen zu prüfen.",
-      "source": "heise.de",
-      "url": "https://www.heise.de/news/Mistral-bestaetigt-Cyberangriff-auf-isolierte-Cloud-Umgebungen-von-Vibe-11572604.html"
+      "title": "Bytedance stellt Weltmodell Seedworld vor – macht flache Bilder begehbar",
+      "summary": "Seedworld 1.0 Preview erzeugt aus Text, Bild, Video, Skizze oder 3D-Form räumliche Szenen mit Physik und Ton und verwandelt flache Bilder in begehbare 4D-Räume. Nutzer platzieren Kamera, Objekte und Ereignisse getrennt in Raum und Zeit; das Modell berechnet Schwerkraft, Trägheit und Kollisionen selbstständig. Zugang gibt es vorerst nur für eingeladene Unternehmenspartner über eine Warteliste, offene Modellgewichte oder eine öffentliche API nennt der Bericht nicht.",
+      "source": "the-decoder.de",
+      "url": "https://the-decoder.de/seedworld-neues-ki-modell-von-bytedance-verwandelt-flache-bilder-in-begehbare-raeume/"
     },
     {
-      "title": "Claude kann jetzt Home-Screen-Widgets für iOS, iPadOS und Android erstellen",
-      "summary": "Nutzer beschreiben in der Claude-App per Text, was ein Widget zeigen soll, etwa einen Countdown mit offenen Aufgaben oder eine Bestellübersicht für den eigenen Online-Shop, und Claude baut daraus ein direkt nutzbares Widget für den Startbildschirm. Die Beta-Funktion steht aktuell nur Pro-, Max- und Ultra-Abonnenten zur Verfügung und benötigt iOS 26.4, iPadOS 26.4 bzw. Android 12 oder neuer. Widgets dürfen auf eine freigegebene App und akzeptierte Websites zugreifen und aktualisieren sich auch bei geschlossener App alle 15 bis 60 Minuten, sensible Kategorien wie Gesundheit, Finanzen und Fitness sind bislang ausgeschlossen; auf Apple-Geräten fehlen noch Funktionen wie Listen-Scrollen, die unter Android bereits funktionieren.",
-      "source": "heise.de",
-      "url": "https://www.heise.de/news/iOS-iPadOS-Android-Claude-baut-Home-Screen-Widgets-11568942.html"
+      "title": "Alibaba veröffentlicht Qwen-Image-3.5: Bildbearbeitung bleibt über hunderte Schritte stabil",
+      "summary": "Qwen-Image-3.5 arbeitet laut Alibaba schneller, setzt Anweisungen genauer um und bleibt bei mehrstufiger Bearbeitung auch nach über 100 Schritten konsistent. Pro Anfrage lassen sich bis zu zehn Referenzbilder kombinieren, es gibt RGBA-Ausgaben mit Transparenzkanal und Textrendering in zig Sprachen. Verfügbar ab sofort per API über QwenCloud und Alibaba Cloud Model Studio (auch Frankfurt-Region), ab 0,012 US-Dollar je 1K-Bild – offene Modellgewichte für lokalen Einsatz gibt es laut Bericht nicht.",
+      "source": "the-decoder.de",
+      "url": "https://the-decoder.de/alibaba-stellt-qwen-image-3-5-vor-bildbearbeitung-soll-auch-nach-hunderten-schritten-stabil-bleiben/"
+    },
+    {
+      "title": "Musks KI-Firma SpaceXSI trainierte Grok laut NYT heimlich mit Claude-Antworten",
+      "summary": "Laut New York Times verglich SpaceXSI über mehr als ein Jahr Grok-Antworten mit denen von Anthropics Claude und übernahm teils Claude-Ausgaben direkt – eine Praxis, die Anthropics Nutzungsbedingungen ausdrücklich untersagen. Nach einer Beschwerde beendete SpaceX Trainingsprojekte mit hunderten Beteiligten; das Grok-Trainingsteam blieb dauerhaft ausgesperrt, Anthropic darf die Nutzung künftig prüfen. Dass der Streit nicht weiter eskalierte, führt der Bericht auch auf die Geschäftsbeziehung zurück – Anthropic zahlt laut Bericht rund 3 Mrd. US-Dollar monatlich für Rechenleistung aus Musks Rechenzentren.",
+      "source": "the-decoder.de",
+      "url": "https://the-decoder.de/elon-musks-ki-firma-spacexsi-trainierte-grok-heimlich-mit-claude-antworten/"
     }
   ],
   "tipps": [
     {
-      "title": "Fünf Agent-Skills für den Alltag mit Claude Code",
-      "summary": "Der Blog aihero.dev beschreibt fünf selbst gebaute Skills: /grill-me befragt einen so lange zu einem Plan, bis Design-Entscheidungen geklärt sind, und beantwortet aus dem Code selbst beantwortbare Fragen gleich mit; /to-spec hält das Besprochene als Spezifikation fest und veröffentlicht sie im Issue-Tracker; /to-tickets zerlegt eine Spezifikation in unabhängig bearbeitbare Tickets mit klaren Abhängigkeiten für mehrere parallel arbeitende Agenten. /tdd erzwingt einen Red-Green-Refactor-Zyklus mit Test vor Implementierung, /improve-codebase-architecture sucht wöchentlich nach unübersichtlichen Strukturen und schlägt vor, verstreute Konzepte zu bündeln.",
-      "source": "aihero.dev (englisch)",
-      "url": "https://aihero.dev/5-agent-skills-i-use-every-day"
+      "title": "Armin Ronacher: Den Verifikations-Flaschenhals bei KI-Agenten gezielt angehen",
+      "summary": "Im Jahresrückblick zu „Agentic Engineering“ argumentiert Armin Ronacher, der Engpass beim KI-gestützten Programmieren sei nicht mehr die Code-Erzeugung, sondern die Verifikation. Seine Empfehlung: möglichst viele Prüfungen in die Toolchain selbst verlagern (starke Typisierung, automatisierte Tests, Compile-Time-Checks), damit Agenten-Output maschinell statt zeilenweise geprüft wird, und Build-/Run-Skripte aktuell halten, damit Menschen die Projekte weiter pflegen können.",
+      "source": "lucumr.pocoo.org",
+      "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/"
     },
     {
-      "title": "„Plan Loop“: Knappe Pläne statt ausführlicher Doku als Regel in der CLAUDE.md",
-      "summary": "Der Vier-Schritte-Workflow Planen -> Umsetzen -> Testen -> Committen soll verhindern, dass ein Coding-Agent ohne Abstimmung drauflosrät; vor jedem Code wird der Plan gemeinsam durchgesprochen und erst nach Freigabe umgesetzt. Als Regel für die CLAUDE.md empfiehlt aihero.dev, Pläne „extrem knapp“ zu halten – notfalls auf Kosten der Grammatik – und jeden Plan mit einer Liste offener Fragen abzuschließen. Ein mitgeliefertes Bash-Skript hängt diese Regeln automatisch an die globale ~/.claude/CLAUDE.md an.",
-      "source": "aihero.dev (englisch)",
-      "url": "https://aihero.dev/my-agents-md-file-for-building-plans-you-actually-read"
-    },
-    {
-      "title": "Warum man „claude init“ besser nie ausführen sollte",
-      "summary": "Der automatisch erzeugten CLAUDE.md rät aihero.dev ab: Jede Zeile vergrößert den beim Start fest vorgegebenen Systemprompt und lässt weniger Raum für Exploration/Umsetzung/Tests, LLMs könnten laut Autor nur rund 300 bis 500 Anweisungen gleichzeitig zuverlässig befolgen. Besonders riskant seien feste Datei-/Service-Referenzen, da sie bei Umbenennungen veralten und den Agenten aktiv in die Irre führen; Befehlslisten/Architekturbeschreibungen kann der Agent selbst aus package.json/Konfigurationsdateien ablesen. Als Alternative empfiehlt der Autor, dem Explore-Schritt zu vertrauen und wiederkehrende Wünsche in gezielt ladbare Skills auszulagern – seine eigene CLAUDE.md enthält dadurch nur einen einzigen Satz.",
-      "source": "aihero.dev (englisch)",
-      "url": "https://aihero.dev/never-run-claude-init"
+      "title": "Vom gesprochenen Wort direkt zum 3D-Druck: Simon Willison testet Sprachsteuerung per KI-Modell",
+      "summary": "Simon Willison hat die Slicer-Software Bambu Studio per Sprache gesteuert: Er beschrieb ein 3D-Objekt laut, OpenAIs Sprachmodell Skydive modellierte es und schickte es direkt an seinen Bambu-Drucker – sein eigenen Worten nach bislang „Tony Stark Jarvis“-artigstes KI-Erlebnis. Die Grundidee – gesprochene Beschreibung per KI-Modell direkt in ein ausführbares Ergebnis umsetzen – lässt sich auch auf andere Aufgaben übertragen.",
+      "source": "simonwillison.net",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/"
     }
   ],
   "reg": [
     {
-      "title": "China legt Volkskongress ersten umfassenden KI-Gesetzentwurf vor",
-      "summary": "China hat laut einem auf Xinhua gestützten Bericht einen Gesetzentwurf zur Entwicklung und Nutzung Künstlicher Intelligenz dem Ständigen Ausschuss des Nationalen Volkskongresses zur ersten Lesung vorgelegt – es wäre das erste umfassende KI-Gesetz des Landes anstelle bisheriger, über mehrere Ministerien verteilter Einzelregelungen. Der Entwurf sieht abgestufte Regeln je nach Risikoeinstufung vor, mit einer gesonderten, noch nicht näher definierten Kategorie für „kritische KI“, sowie Haftungsregeln bei Verstößen gegen Sicherheitspflichten über den gesamten Lebenszyklus eines Systems. Laut Bericht soll Minderjährigen kein virtueller Partner angeboten werden; der Entwurf verbindet die Pflichten zugleich mit Förderzielen für Forschung und wirtschaftlichen KI-Einsatz, ein Verabschiedungstermin steht noch nicht fest.",
-      "source": "derstandard.at",
-      "url": "https://www.derstandard.at/story/3000000356104/china-treibt-pl228ne-f252r-umfassendes-ki-gesetz-voran"
+      "title": "Umstrittener Zitis-Partner dockt bei deutschem KI-Sicherheitsinstitut AISI an",
+      "summary": "Die Bundesbehörde Zitis, bekannt als Entwicklungsstelle für Staatstrojaner und Sicherheitslücken-Exploits, ist laut heise seit November Teil des Aufbaustabs für das deutsche KI-Sicherheitsinstitut AISI in Berlin. Zitis soll als Schnittstelle zu Polizei und Nachrichtendiensten fungieren und eigene technische Analysen durchführen. Kritiker warnen vor einem Interessenkonflikt: KI-Anbieter könnten zögern, Code oder unveröffentlichte Modelle zu teilen, wenn Erkenntnisse in Geheimdienst-Arsenale fließen könnten; die rechtliche Grundlage sei zudem diffus.",
+      "source": "heise.de",
+      "url": "https://www.heise.de/news/Umstrittener-Partner-fuer-KI-Sicherheit-Zitis-dockt-beim-AISI-Deutschland-an-11573655.html"
+    },
+    {
+      "title": "US-Kongress lädt fünf KI-Chefs zu Anhörung über KI-Leitplanken im Februar",
+      "summary": "Die Demokraten im Energy and Commerce Committee des US-Repräsentantenhauses haben für den 9. Februar 2027 eine Anhörung zu KI-Regeln angekündigt, zu der Sam Altman, Dario Amodei, Elon Musk, Sundar Pichai und Mark Zuckerberg erscheinen sollen. Hintergrund: Die Demokraten übernehmen ab Januar die Mehrheit in beiden Kongresskammern und damit die Ausschussvorsitze. Die Teilnahme der CEOs gilt als erwartet, aber noch nicht bestätigt.",
+      "source": "heise.de",
+      "url": "https://www.heise.de/news/Anhoerung-von-fuenf-KI-CEOs-im-US-Kongress-im-Februar-11573541.html"
+    },
+    {
+      "title": "Südkorea erlässt Notfall-Leitlinien gegen KI-Agenten-Telefonspam",
+      "summary": "Südkoreas Regierung hat Notfall-Leitlinien veröffentlicht, nachdem persönliche KI-Agenten, die im Namen von Bürgern anrufen, Telefon-Beratungsdienste überlastet haben – ausgelöst u. a. durch die App „Pickle“, deren Nutzerzahl binnen sechs Wochen um das 50-Fache auf rund 1,17 Mio. stieg. Behördenmitarbeiter dürfen Gespräche künftig eigenständig beenden, ohne dass dies ihre Leistungsbewertung beeinflusst; ein generelles Verbot von KI-Anrufen plant die Regierung nicht, für 2027 ist aber ein Gesetzespaket zur Haftung von KI-Agenten angekündigt.",
+      "source": "the-decoder.de",
+      "url": "https://the-decoder.de/ki-spam-suedkorea-reagiert-mit-notfall-leitlinien-auf-ki-agenten-anrufe/"
     }
   ],
   "forschung": [
     {
-      "title": "Anonymer möglicher KI-Beweis für das Langlands-Programm aufgetaucht – noch unverifiziert",
-      "summary": "Eine anonyme Person hat auf GitHub einen rund 18 Millionen Zeilen umfassenden, knapp 100 GB großen möglichen Teilbeweis für das Langlands-Programm veröffentlicht – jene seit den 1960er-Jahren verfolgte „große vereinheitlichte Theorie der Mathematik“, die zahlentheoretische Fragen in geometrische übersetzt. Ein Code-Kommentar in einer Lean-Datei verweist auf „Claude“, ohne dass ein konkretes Modell genannt wird; in sozialen Medien wird spekuliert, Autor sei der Anthropic-Mathematiker Levent Alpöge, was der Artikel ausdrücklich nicht als erwiesen bezeichnet. Der MIT-Mathematiker Andrew Sutherland prüft den Beweis unabhängig mithilfe von KI und hat bislang keine Fehler gefunden, seine Analyse läuft aber noch – verifiziert oder von Mathematikern bestätigt ist der Beweis damit nicht.",
+      "title": "Medizin-Fachjournal NEJM AI macht KI-Prüfung zum festen Bestandteil des Peer-Review",
+      "summary": "NEJM AI führt ab 2027 eine KI-gestützte Redaktionsprüfung als festen Bestandteil des Begutachtungsprozesses ein und senkt die Mindestzahl externer Gutachten von zwei auf eins. Der Redakteur nutzt lizenzierte Unternehmens-KI-Systeme, um gezielt nach statistischen Fehlern und übersehenen Störvariablen zu suchen – die KI liefert nur Hinweise, keine Empfehlung, Menschen entscheiden über Ablehnung oder Überarbeitung. Grund sind stark steigende Einreichungszahlen bei knappem Gutachter-Angebot; die KI wird dabei ausdrücklich „als fehlbar eingestuft“.",
       "source": "the-decoder.de",
-      "url": "https://the-decoder.de/langlands-programm-anonyme-person-veroeffentlicht-moeglichen-ki-beweis-fuer-die-grosse-vereinheitlichte-theorie-der-mathematik/"
-    },
-    {
-      "title": "Amazons Gesundheits-KI verriet bei Sicherheitstest eigene Code-Lücken",
-      "summary": "Das Tel Aviver Cybersicherheits-Start-up Rein Security brachte Amazons KI-Gesundheitsassistenten „Health AI“ (nutzbar über One Medical und Amazon Pharmacy) laut einem Bericht der Financial Times mit einfachen englischen Texteingaben dazu, sich selbst Betreiberrechte zuzuschreiben – daraufhin beschrieb der Assistent seinen eigenen Code und nannte eine Schwachstelle, über die laut der KI Patientendaten samt Identifikationsnummern hätten abfließen können. Rein meldete die Lücken an Amazon statt sie auszunutzen und erhielt dafür eine nicht näher bezifferte Prämie. Amazon widerspricht der Darstellung als übertrieben – die KI habe nur Möglichkeiten aufgelistet, Schutzmaßnahmen hätten einen echten Datenabfluss verhindert –, räumt aber ein, dass der Assistent diese Angaben gar nicht erst hätte machen dürfen.",
-      "source": "the-decoder.de",
-      "url": "https://the-decoder.de/amazons-gesundheits-ki-health-ai-verraet-im-test-potenzielle-luecken-im-eigenen-code/"
+      "url": "https://the-decoder.de/medizin-fachjournal-macht-ki-pruefung-zum-festen-bestandteil-des-peer-review-prozesses/"
     }
   ],
   "omitted": [
-    {
-      "title": "Apple Intelligence startet nach über zwei Jahren Verzögerung in China",
-      "source": "heise.de",
-      "url": "https://www.heise.de/news/Apple-Intelligence-nun-in-China-mit-iOS-27-3-und-Co-11568946.html"
-    },
-    {
-      "title": "Eigenleben von KI-Agenten: OpenAI-Mitarbeiter ermutigte offenbar eigenwillige Agenten",
-      "source": "heise.de",
-      "url": "https://www.heise.de/news/OpenAI-Mitarbeiter-ermutigte-eigenwillige-KI-Agenten-11572947.html"
-    },
-    {
-      "title": "Codex Cloud: OpenAI bringt interaktive Live-Vorschau für iPhone-/iPad-Apps in den Browser",
-      "source": "the-decoder.de",
-      "url": "https://the-decoder.de/codex-cloud-openai-bringt-interaktive-live-vorschau-fuer-iphone-und-ipad-apps-in-den-browser67495-2/"
-    },
-    {
-      "title": "KI-Detektor Pangram: Altmodischer Schreibstil kann KI-Texte tarnen",
-      "source": "heise.de",
-      "url": "https://www.heise.de/news/KI-Detektor-Pangram-Altmodischer-Stil-kann-KI-Texte-tarnen-11572750.html"
-    },
-    {
-      "title": "Microsoft-Studie: Selbstorganisierte KI-Agenten sollen besser/günstiger programmieren als feste Teams",
-      "source": "the-decoder.de",
-      "url": "https://the-decoder.de/selbstorganisierte-ki-agenten-programmieren-in-microsoft-tests-besser-und-guenstiger-als-feste-agenten-teams/"
-    }
+    { "title": "Google-KI-Hack: Angreifer stiehlt Gemini-Code, das FBI ermittelt", "source": "the-decoder.de", "url": "https://the-decoder.de/google-ki-hack-angreifer-stiehlt-gemini-code-das-fbi-ermittelt/" },
+    { "title": "Agibot stellt humanoiden Roboter Nora als KI-Bühnenstar vor", "source": "heise.de", "url": "https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html" },
+    { "title": "Audio-Leak: Metas KI-Chef hält Menschen für „so dumm“ und warnt vor Jobverlust", "source": "heise.de", "url": "https://www.heise.de/news/Audio-Leak-Metas-KI-Chef-haelt-Menschen-fuer-so-dumm-und-warnt-vor-Jobverlust-11573757.html" },
+    { "title": "Huawei setzt auf Ascend-Chips gegen Nvidia-Dominanz", "source": "heise.de", "url": "https://www.heise.de/news/Huawei-warnt-vor-anhaltenden-Engpaessen-bei-der-Chipfertigung-11573417.html" },
+    { "title": "Verdeckte Datensammlung in Claude: Anthropic entschuldigt sich und löscht Nutzerdaten", "source": "the-decoder.de", "url": "https://the-decoder.de/verdeckte-datensammlung-in-claude-anthropic-entschuldigt-sich-und-loescht-nutzerdaten/" }
   ]
 }
